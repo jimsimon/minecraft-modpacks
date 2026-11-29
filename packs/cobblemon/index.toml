@@ -6,11 +6,6 @@ hash = "8f6fa13dd7e2cee50adace7f1083e5a5490928e16fe344e8ac882a19f3beb249"
 metafile = true
 
 [[files]]
-file = "addons-client/cobblemon.pw.toml"
-hash = "4ee82c782d240cf3bce3c939203ddc4f331e80c1f8e499208370f53bbc9ba6f3"
-metafile = true
-
-[[files]]
 file = "addons-client/e19-cobblemon-minimap-icons.pw.toml"
 hash = "1abb9166c5cf2b048bb81fd3f8856e6ac29baa29e4eb43b355499f709b1ce470"
 metafile = true
@@ -27,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "config/cobblemon/main.json"
-hash = "0e7b0b7634ee2e3cc4efedef96dbd1329c65c4dd7e2cc8d66ec7fa0cc3af19c7"
+hash = "ca22ef9ed501af994f444faea0aef82f999c7e9bfbe94b6d4dda9c4c3042490a"
 
 [[files]]
 file = "config/controlify/server.json"
@@ -173,12 +168,12 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-capture-xp.pw.toml"
-hash = "18db278b07d9ce9b6c259564e29669d2077dd3799bedb58867c87c0c05698f20"
+hash = "6355a0256233330a059d3ebcf5880f96b0ed24b358263b0d2ad23725e9d709c6"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-counter.pw.toml"
-hash = "f17cd5fa7df5aa2c2e17db7356e8bc06d69dfc0d1a4e62863f317950455484e9"
+hash = "b5084208eb49bd9e9cda67557ae49f3f7e80f084ba04549d91950d6bde013412"
 metafile = true
 
 [[files]]
@@ -188,7 +183,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-gts.pw.toml"
-hash = "df7552121292cdc1d42f8234923774a55816e5fbff57f76d1570e0d71985d08b"
+hash = "8f8513f4b9faa16f9e27c8ddcf518c4120373905814b00c9fba2c2edb272c4e1"
 metafile = true
 
 [[files]]
@@ -233,12 +228,12 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-spawn-notification.pw.toml"
-hash = "2f0ad24b30bf511025f8adfe3e3db5b95823e7a35239e43c62090af5cda04f2c"
+hash = "3ac88c802657adcdc183cdd20b651ab9e3d14c8a8f4094e83133d0966f06fc32"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-tim-core.pw.toml"
-hash = "ad08249b753f6f598d9478328b6eac03883f7189ea0509135a9e068894e98751"
+hash = "ae7e1c76ffda4a7e1a081a62adb26fcfdfd3ce4fe65f12e13b330406aed05ec5"
 metafile = true
 
 [[files]]
@@ -248,7 +243,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon.pw.toml"
-hash = "4ee82c782d240cf3bce3c939203ddc4f331e80c1f8e499208370f53bbc9ba6f3"
+hash = "7b456ba44d7ffde560f6a98edb9012fe17a8e47a74ff3701ec9026c07d5b2c62"
 metafile = true
 
 [[files]]

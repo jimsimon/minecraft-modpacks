@@ -27,9 +27,9 @@ Cobblemon Delta client pack, which does not ship any of its server features.
 | Cobblemon Towns & Structures | Eight Kanto cities (Pewter, Cerulean, Vermilion, Celadon, Fuchsia, Saffron, Cinnabar, Viridian) with gyms, Poké Marts, Poké Centers, the Pewter museum, Celadon game corner and a Rocket hideout; a datapack in `datapacks/` (server-side) plus its NPC skin pack in `addons-client/`. Only generates in new chunks |
 | Radical Cobblemon Trainers | 1,500+ NPC trainers roaming the world (Radical Red, Unbound, BDSP); requires Cobblemon 1.8 since 0.19.0 (pulls RCT API, Forge Config API Port) |
 | Cobbreeding | Pokémon breeding through pastures; 2.3.0 is the Cobblemon 1.8 build (pulls Cloth Config) |
-| Cobblemon Capture XP | Team gains XP on capture; 1.8.1 build (pulls Tim Core; server-side only) |
+| Cobblemon Capture XP | Team gains XP on capture; 1.8.4 build (pulls Tim Core; server-side only) |
 | Cobblemon: SafePastures | Pastured Pokémon cannot be killed or stolen; 1.8 build (server-side only) |
-| Cobblemon Spawn Notification | Chat announcements for legendary/shiny/rare spawns; 1.8.1 build. Installed on clients too, purely so the message translations resolve (otherwise chat shows raw keys). `datapacks/spawn-notification-quiet` overrides its despawn broadcast so "it left" lines are not sent |
+| Cobblemon Spawn Notification | Chat announcements for legendary/shiny/rare spawns; 1.8.4 build. Installed on clients too, purely so the message translations resolve (otherwise chat shows raw keys). `datapacks/spawn-notification-quiet` overrides its despawn broadcast so "it left" lines are not sent |
 | Hidden Ability Spawns | Configurable chance of wild hidden abilities; 1.8 build (server-side only) |
 | Cobblemon PokeNav | PokéNav device for tracking spawns and party info |
 | Waystones | Teleport network via waystone blocks (pulls Balm) |
@@ -45,7 +45,7 @@ Cobblemon Delta client pack, which does not ship any of its server features.
 | Nava's ZA Megas | All Pokémon Legends: Z-A Megas on top of Mega Showdown; 1.8 build |
 | Cobble Café Forms | Café ReMix outfits/costumes for Pokémon; 1.8 build |
 | Cobblemon Smartphone | In-game phone for party/PC/Pokédex shortcuts; 1.8 patch |
-| Cobblemon Counter | KO/capture streaks per species (shiny chaining); 1.8.1 build |
+| Cobblemon Counter | KO/capture streaks per species (shiny chaining); 1.8.4 build |
 | Cobblemon PlayerXP | Players earn Minecraft XP from battles |
 | Catch Indicator | Unseen/seen/caught icon on wild Pokémon; requires 1.8 (client-side only) |
 | Catch Rate Display | Live catch percentage per ball in battle; 1.8.1 (client-side only) |
