@@ -21,6 +21,10 @@ hash = "3e0f2e43b5092fb8451a08a61588673c240a50c9186b2b40cd78ee32a23e6187"
 metafile = true
 
 [[files]]
+file = "config/cobbledollars/common.json"
+hash = "664b621d96082104b582d26a752820a7196bf2713765c53c2f158fce360d434c"
+
+[[files]]
 file = "config/cobblemon/main.json"
 hash = "ca22ef9ed501af994f444faea0aef82f999c7e9bfbe94b6d4dda9c4c3042490a"
 
@@ -61,9 +65,20 @@ file = "config/starterkit/kits/Default.txt"
 hash = "ff83c1798aa1e452ee6821b37ce54e5e1417eaa4930d4a848fedb64c126de58b"
 
 [[files]]
-file = "datapacks/cobblemon-towns-structures-structures.pw.toml"
-hash = "a816905367bd94a17c02bc837254e398a80dd4e1bec50f4210e3d68c6ea60ca3"
-metafile = true
+file = "datapacks/cities-compat/data/ccs/tags/worldgen/structure/cities_with_water.json"
+hash = "901837a079a897e0da0648cdd692175f0161c9c3fa4b18221217c5338fc5cd93"
+
+[[files]]
+file = "datapacks/cities-compat/data/cobblemon/npcs/base.json"
+hash = "05a39998f8f61fdd708313f96e16f1b5b343091c3c1a92c22f1a0b049dfb4c36"
+
+[[files]]
+file = "datapacks/cities-compat/data/cobblemon/npcs/nurse_joy.json"
+hash = "6516d17ec26c007bc4b215d959e9df8bc3766b6db515b63ffd46bf70272bb139"
+
+[[files]]
+file = "datapacks/cities-compat/pack.mcmeta"
+hash = "c995ba0dda29f9501f869f54edb69a07b9b1bc87e4bb1dcfc4e633a3fdb86716"
 
 [[files]]
 file = "datapacks/cobblesafari-plant-drops/data/cobblesafari/loot_table/blocks/buzzwole_plant.json"
@@ -179,6 +194,11 @@ hash = "11a6d5cd5e318880b5c194dd6a85d938db75b0c6d3bd0370b2a02d9d2613ce93"
 metafile = true
 
 [[files]]
+file = "mods/cobbledollars.pw.toml"
+hash = "5445af3386de70652c343c0fb0381f0184d4dd91b9cddb9fb947d5205e05aa4f"
+metafile = true
+
+[[files]]
 file = "mods/cobblefurnies.pw.toml"
 hash = "bc4e4ba104df378021e1a23677456f688026bd24f798f9b1c1dd817d8a420fb4"
 metafile = true
@@ -186,6 +206,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-capture-xp.pw.toml"
 hash = "6355a0256233330a059d3ebcf5880f96b0ed24b358263b0d2ad23725e9d709c6"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-cities-structures.pw.toml"
+hash = "283e68ceeda997e35226a290df5921feef6e6294cb7e3752e3d48ee8ad3f048a"
 metafile = true
 
 [[files]]
@@ -337,6 +362,10 @@ metafile = true
 file = "mods/fallingleaves.pw.toml"
 hash = "ad4e8689c50fedd770fb5cf28561edbd41f6b483bcfd6e3dd3d0c337789c0110"
 metafile = true
+
+[[files]]
+file = "mods/family-balance-guard.jar"
+hash = "736f1c515f35934bb744034d6ef04c684dadda8a1970aa988edadf1a9c0e88a7"
 
 [[files]]
 file = "mods/ferrite-core.pw.toml"

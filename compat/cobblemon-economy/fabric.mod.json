@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "family_balance_guard",
+  "name": "Cobblemon Economy • Preserve saved balances",
+  "version": "1.0.0",
+  "environment": "*",
+  "mixins": ["family-balance-guard.mixins.json"],
+  "depends": {
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabricloader": ">=0.20.1",
+    "cobblemon-economy": "0.0.19",
+    "cobbledollars": "2.0.0+Beta-6.1+1.21.1"
+  }
+}

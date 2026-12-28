@@ -1,12 +1,12 @@
 name = "Cobblemon"
 author = "Jim Simon"
-version = "1.40.0"
+version = "1.41.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3528b6ddd88afcda8c262c8831aaf35a9e94eb225b8bf17d9a0c9b4a59e3f513"
+hash = "d97ca95d71dd4fe2054143ce0dfb2892031055595269111141fc938a8f796b2f"
 
 [versions]
 fabric = "0.20.1"

@@ -13,9 +13,10 @@ Cobblemon Delta client pack, which does not ship any of its server features.
 | Cobblemon Ultra Wormholes | Timed Ultra Beast invasion events with a shared boss HP pool; `config/ultra_wormholes.json`, `/wormhole start\|stop\|status\|reload` (server-side only; optional client visuals) |
 | Cobblemon Raid Dens | Raid dens with Mega and Dynamax raid bosses. Requires Asymmetric Battles API and GeckoLib |
 | CobbleSafari | Safari Zone and dungeon dimensions. The bundled `datapacks/cobblesafari-plant-drops` fixes the Buzzwole and Pheromosa plant loot tables in 0.4.1 by using string values for block ages on Minecraft 1.21.1 |
-| Cobblemon Economy | PokéDollars and shops |
-| Cobblemon GTS | Global trade station (server-side only). Needs Impactor at runtime: its only built-in economy bridge is Impactor's EconomyService, and without it any purchase crashes the server (NoClassDefFoundError). Not declared in its fabric.mod.json, so `check-deps.py` cannot see it |
-| Impactor | GTS uses this API for PokéDollar transactions. Install it on both sides because Cobblemon Economy 0.0.19 loads Impactor service classes during client startup too |
+| Cobblemon Economy | PokéDollars, battle rewards and shops. Keep the world’s `main_currency` set to `cobeco` |
+| CobbleDollars | Required by the new Poké Marts. Cobblemon Economy supplies its balance. `config/cobbledollars/common.json` disables duplicate battle payouts |
+| Cobblemon GTS | Server-side trading. CobbleDollars registers its GTS provider at highest priority and credits offline sellers when they rejoin |
+| Impactor | Economy API and fallback GTS provider. Cobblemon Economy 0.0.19 also needs its classes on clients |
 | Starter Kit | First-join kit defined in `config/starterkit/kits/Default.txt`: 64 Poké Balls, 10 each Quick/Great/Ultra Balls, 64 torches, Rotom Phone (CobbleSafari), Poké Rod, PokéNav, Pokédex, diamond pickaxe and axe, netherite-tier Traveler's Backpack; pulls Collective |
 | Cobblemon Poke Fusion | Fuse two or three Pokémon into a configured result; author states Cobblemon 1.7+/1.8 support |
 | Cobblemon: Pokedex Rewards | Rewards for Pokédex milestones via chest menus; built for Cobblemon 1.8.1 (server-side only) |
@@ -24,7 +25,7 @@ Cobblemon Delta client pack, which does not ship any of its server features.
 | Simple Voice Chat | Proximity voice; each server needs its own UDP port in the 24454-24470 range |
 | Terralith | Overworld biome overhaul using vanilla blocks; Cobblemon's spawn data targets its biomes. Same worldgen Cobbleverse uses |
 | Tectonic | Larger-scale terrain: taller mountains, deeper valleys and caves; layers on top of Terralith |
-| Cobblemon Towns & Structures | Eight Kanto cities (Pewter, Cerulean, Vermilion, Celadon, Fuchsia, Saffron, Cinnabar, Viridian) with gyms, Poké Marts, Poké Centers, the Pewter museum, Celadon game corner and a Rocket hideout; a datapack in `datapacks/` (server-side) plus its NPC skin pack in `addons-client/`. Generates only in new chunks. Keep the 1.0.04 datapack and matching NPC skins together. Later city releases require a second economy, CobbleDollars |
+| Cobblemon Cities & Structures | Kanto cities, Gym Leaders, Poké Marts and the Indigo Plateau. New buildings generate in unexplored chunks. `datapacks/cities-compat` keeps the old town NPC classes and fixes the water structure tag. The original client skin pack still supplies the old NPC textures |
 | Radical Cobblemon Trainers | 1,500+ NPC trainers roaming the world (Radical Red, Unbound, BDSP); requires Cobblemon 1.8 since 0.19.0 (pulls RCT API, Forge Config API Port) |
 | Cobbreeding | Pokémon breeding through pastures. Requires Cloth Config and Architectury |
 | Cobblemon Capture XP | Team gains XP on capture; 1.8.4 build (pulls Tim Core; server-side only) |
@@ -99,6 +100,19 @@ The `.mrpack` format cannot carry launcher settings, so set memory yourself:
 they are installed. A world created before pack 1.6.0 keeps vanilla terrain in
 explored chunks with hard seams at the edge of new generation; regenerate the
 world (delete `world/` while the server is stopped) for a clean result.
+
+## Upgrading from Towns & Structures
+
+Back up the stopped server before upgrading. Install the full pack on the
+server and clients. Existing towns retain their original buildings and NPCs.
+Explore new chunks to find the new shops and gyms. City Gym Leaders use
+Cobblemon's battle system and record wins through advancements. Radical Trainers
+keeps its own free-roam progression and Rad Gyms keeps its own gym templates.
+
+The included `mods/family-balance-guard.jar` prevents an absent or outdated
+CobbleDollars player tag from overwriting the Cobblemon Economy database at
+login. Keep it installed with these versions. See the [source and test
+procedure](../../compat/cobblemon-economy/) before changing economy mods.
 
 ## Radical Trainers settings
 

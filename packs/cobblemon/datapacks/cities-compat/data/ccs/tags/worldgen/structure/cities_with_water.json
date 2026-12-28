@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "values": [
+    "ccs:cerulean",
+    "ccs:ss_anne",
+    "ccs:johto/cianwood",
+    "ccs:johto/olivine",
+    {"id": "bca:village/water_large", "required": false},
+    {"id": "bca:village/water_mid", "required": false}
+  ]
+}

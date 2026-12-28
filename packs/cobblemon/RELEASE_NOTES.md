@@ -1,3 +1,11 @@
+## Existing worlds
+
+Stop the server and back up the full server directory before upgrading.
+Install the full pack on both sides, including `family-balance-guard.jar`.
+Keep Cobblemon Economy as the primary currency (`main_currency` set to
+`cobeco`). Verify a returning player's balance before opening the server.
+New cities generate in unexplored chunks. Existing towns keep their buildings.
+
 ## Client setup
 
 - Java 21.

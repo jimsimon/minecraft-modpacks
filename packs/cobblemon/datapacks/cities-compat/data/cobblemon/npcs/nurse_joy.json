@@ -1,0 +1,13 @@
+{
+  "names": ["nurse_joy"],
+  "hitbox": "player",
+  "canDespawn": false,
+  "ai": [{
+    "type": "apply_behaviours",
+    "behaviours": ["cobblemon:core", "cobblemon:looks_around"]
+  }],
+  "interaction": {
+    "type": "dialogue",
+    "dialogue": "ccs:nurse_joy"
+  }
+}
