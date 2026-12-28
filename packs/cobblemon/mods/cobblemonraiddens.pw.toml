@@ -1,13 +1,13 @@
 name = "Cobblemon Raid Dens"
-filename = "cobblemonraiddens-fabric-0.12.1+1.21.1.jar"
+filename = "cobblemonraiddens-fabric-0.14.11+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/GebWh45l/versions/vubpu1Xb/cobblemonraiddens-fabric-0.12.1%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/GebWh45l/versions/u13EdYV8/cobblemonraiddens-fabric-0.14.11%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "e7b682b5824aab5b92cdb02d4df04c7efd49340164d1258a6a04379b8feb0fe35e80fb47a240cfb3e6f7f564ab856b68acaec2f750472ff392052356e44041b1"
+hash = "8583baa85e1ad4952ea00223c63327ce89cc2331f5debbc87138d2f493deb916bc51566a70ed2142c1a7ac90444b558c8d141888c5caf009ef8e2bd65feea025"
 
 [update]
 [update.modrinth]
 mod-id = "GebWh45l"
-version = "vubpu1Xb"
+version = "u13EdYV8"

@@ -1,13 +1,13 @@
 name = "Cobblemon Catch Rate Display"
-filename = "catchrate-display-fabric-2.12.3.jar"
+filename = "catchrate-display-fabric-2.12.11.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/vADO40xp/versions/rh5xmGEe/catchrate-display-fabric-2.12.3.jar"
+url = "https://cdn.modrinth.com/data/vADO40xp/versions/kwuGXtUq/catchrate-display-fabric-2.12.11.jar"
 hash-format = "sha512"
-hash = "b933b0914a17695542560885b85d7dd1d5c315f86793ae4bc155394d2d100386c6bd8be67c97321a3a657684feb3a05db8ad38fbe8bd281ba2892e77ef890f94"
+hash = "95de04261fe9eef36568c979a5ac1e0e5a8c304ca6bd33c952c32673d5f4515d3fefe5edeeb102348d202b956ae819a3822ec53f759fd3afbe34c890a2ba7b1d"
 
 [update]
 [update.modrinth]
 mod-id = "vADO40xp"
-version = "rh5xmGEe"
+version = "kwuGXtUq"

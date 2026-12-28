@@ -7,15 +7,15 @@ Cobblemon Delta client pack, which does not ship any of its server features.
 | Mod | Why |
 |---|---|
 | Cobblemon | The Pokémon mod. 1.8 includes native TMs. |
-| Rad Gyms | Gym leaders and badges; built against Cobblemon 1.8.1 |
+| Rad Gyms | Gym leaders and badges. Requires RCT API 0.16.2 or newer |
 | Cobblemon: Mega Showdown | Mega Evolution, Dynamax/Gigantamax, Z-Moves, Terastallization; datapack-driven (pulls oωo, Accessories, Architectury) |
 | Wild Battle API | Library required by Ultra Wormholes but undeclared on Modrinth (server-side only) |
 | Cobblemon Ultra Wormholes | Timed Ultra Beast invasion events with a shared boss HP pool; `config/ultra_wormholes.json`, `/wormhole start\|stop\|status\|reload` (server-side only; optional client visuals) |
-| Cobblemon Raid Dens | Raid dens with raid bosses incl. Mega/Dynamax raids; 0.12 adds Cobblemon 1.8 support (pulls GeckoLib) |
-| CobbleSafari | Safari Zone dimension; 0.3.5 is the Cobblemon 1.8 build |
+| Cobblemon Raid Dens | Raid dens with Mega and Dynamax raid bosses. Requires Asymmetric Battles API and GeckoLib |
+| CobbleSafari | Safari Zone and dungeon dimensions. The bundled `datapacks/cobblesafari-plant-drops` fixes the Buzzwole and Pheromosa plant loot tables in 0.4.1 by using string values for block ages on Minecraft 1.21.1 |
 | Cobblemon Economy | PokéDollars and shops |
 | Cobblemon GTS | Global trade station (server-side only). Needs Impactor at runtime: its only built-in economy bridge is Impactor's EconomyService, and without it any purchase crashes the server (NoClassDefFoundError). Not declared in its fabric.mod.json, so `check-deps.py` cannot see it |
-| Impactor | Economy/API library used by GTS; Cobblemon Economy registers its PokéDollars with it, so GTS prices are paid in the same currency (server-side only) |
+| Impactor | GTS uses this API for PokéDollar transactions. Install it on both sides because Cobblemon Economy 0.0.19 loads Impactor service classes during client startup too |
 | Starter Kit | First-join kit defined in `config/starterkit/kits/Default.txt`: 64 Poké Balls, 10 each Quick/Great/Ultra Balls, 64 torches, Rotom Phone (CobbleSafari), Poké Rod, PokéNav, Pokédex, diamond pickaxe and axe, netherite-tier Traveler's Backpack; pulls Collective |
 | Cobblemon Poke Fusion | Fuse two or three Pokémon into a configured result; author states Cobblemon 1.7+/1.8 support |
 | Cobblemon: Pokedex Rewards | Rewards for Pokédex milestones via chest menus; built for Cobblemon 1.8.1 (server-side only) |
@@ -24,9 +24,9 @@ Cobblemon Delta client pack, which does not ship any of its server features.
 | Simple Voice Chat | Proximity voice; each server needs its own UDP port in the 24454-24470 range |
 | Terralith | Overworld biome overhaul using vanilla blocks; Cobblemon's spawn data targets its biomes. Same worldgen Cobbleverse uses |
 | Tectonic | Larger-scale terrain: taller mountains, deeper valleys and caves; layers on top of Terralith |
-| Cobblemon Towns & Structures | Eight Kanto cities (Pewter, Cerulean, Vermilion, Celadon, Fuchsia, Saffron, Cinnabar, Viridian) with gyms, Poké Marts, Poké Centers, the Pewter museum, Celadon game corner and a Rocket hideout; a datapack in `datapacks/` (server-side) plus its NPC skin pack in `addons-client/`. Only generates in new chunks |
+| Cobblemon Towns & Structures | Eight Kanto cities (Pewter, Cerulean, Vermilion, Celadon, Fuchsia, Saffron, Cinnabar, Viridian) with gyms, Poké Marts, Poké Centers, the Pewter museum, Celadon game corner and a Rocket hideout; a datapack in `datapacks/` (server-side) plus its NPC skin pack in `addons-client/`. Generates only in new chunks. Keep the 1.0.04 datapack and matching NPC skins together. Later city releases require a second economy, CobbleDollars |
 | Radical Cobblemon Trainers | 1,500+ NPC trainers roaming the world (Radical Red, Unbound, BDSP); requires Cobblemon 1.8 since 0.19.0 (pulls RCT API, Forge Config API Port) |
-| Cobbreeding | Pokémon breeding through pastures; 2.3.0 is the Cobblemon 1.8 build (pulls Cloth Config) |
+| Cobbreeding | Pokémon breeding through pastures. Requires Cloth Config and Architectury |
 | Cobblemon Capture XP | Team gains XP on capture; 1.8.4 build (pulls Tim Core; server-side only) |
 | Cobblemon: SafePastures | Pastured Pokémon cannot be killed or stolen; 1.8 build (server-side only) |
 | Cobblemon Spawn Notification | Chat announcements for legendary/shiny/rare spawns; 1.8.4 build. Installed on clients too, purely so the message translations resolve (otherwise chat shows raw keys). `datapacks/spawn-notification-quiet` overrides its despawn broadcast so "it left" lines are not sent |
@@ -35,24 +35,24 @@ Cobblemon Delta client pack, which does not ship any of its server features.
 | Waystones | Teleport network via waystone blocks (pulls Balm) |
 | Repurposed Structures | More vanilla-structure variants (pulls MidnightLib; server-side only) |
 | MobsBeGone | Blocks vanilla mob spawns; blocklist in `config/mobsbegone-blacklist.json` (copied from Cobbleverse: all hostile mobs and vanilla animals, villagers kept) (server-side only) |
-| AllTheMons x Mega Showdown (addon) | Community merge of "missing Pokémon" addons, v4.0 built for Cobblemon 1.8 and Mega Showdown. A combined data+resource pack in `addons/`; Global Packs loads it on the server and auto-enables it on clients |
-| Laser's Fakemon Pack | Original Fakemon, regional variants and convergent species. Version 1.7 is built for Cobblemon 1.8 and requires Mega Showdown; installed on both sides so clients receive its models, textures and translations |
+| AllTheMons x Mega Showdown (addon) | Community merge of missing Pokémon addons. Global Packs loads the v5.0 zip in `addons/` as both data and resources. Requires Mega Showdown 1.3.1 or newer |
+| Laser's Fakemon Pack | Original Fakemon, regional variants and convergent species. Requires Mega Showdown and includes client models, textures and translations |
 | Patch's Extra Eevees | Ten missing-type Eeveelutions: Bug, Fighting, Rock, Ground, Normal, Steel, Dragon, Flying, Ghost and Poison. Version 4.1 for Cobblemon 1.8, using the NoEVO build so normal Espeon/Umbreon keep their friendship evolutions. Loaded from `addons/` on both sides; includes Pokédex entries, natural spawns and Xaero icons |
 | Global Packs | Loads the bundled `datapacks/` and `addons/` on every world and client; `datapacks/no-hunger` keeps the hunger bar full and `datapacks/spawn-notification-quiet` silences despawn notices, `datapacks/keep-inventory` sets `keepInventory` and `playersSleepingPercentage 1` (one sleeper skips the night) on world load (server-side only) |
 | Pokeblocks | Placeable Pokémon dolls/plushies (pulls GeckoLib) |
-| CobbleFurnies | Cobblemon-themed furniture: Poké Ball chairs, PC-style desks and more (pulls Resourceful Lib) |
+| CobbleFurnies | Poké Ball chairs, PC-style desks and other furniture. Version 1.2.1 requires Fabric Loader 0.20.1 and Fabric API 0.116.18 or newer |
 | Handcrafted | General furniture: tables, chairs, benches, shelves, kitchen blocks |
 | Nava's ZA Megas | All Pokémon Legends: Z-A Megas on top of Mega Showdown; 1.8 build |
 | Cobble Café Forms | Café ReMix outfits/costumes for Pokémon; 1.8 build |
-| Cobblemon Smartphone | In-game phone for party/PC/Pokédex shortcuts; 1.8 patch |
+| Cobblemon Smartphone | In-game phone for party, PC and Pokédex shortcuts and route navigation |
 | Cobblemon Counter | KO/capture streaks per species (shiny chaining); 1.8.4 build |
 | Cobblemon PlayerXP | Players earn Minecraft XP from battles |
-| Catch Indicator | Unseen/seen/caught icon on wild Pokémon; requires 1.8 (client-side only) |
-| Catch Rate Display | Live catch percentage per ball in battle; 1.8.1 (client-side only) |
+| Catch Indicator | Unseen, seen and caught icons on wild Pokémon (client only). Requires OS Cobblemon Library on both sides |
+| Catch Rate Display | Live catch percentage per ball in battle (client only) |
 | Ok Zoomer | Zoom key (default C) with scroll-to-adjust; chosen over Zoomify, which crashes on Steam Deck (client-side only) |
 | Xaero's Minimap | Corner minimap with waypoints and entity radar (client-side only) |
 | Xaero's World Map | Full-screen explored-world map, shares waypoints with the minimap (client-side only) |
-| E19 Cobblemon Minimap Icons, 1.8-compat build (resource pack) | Pokémon head icons on Xaero's minimap/world map instead of generic dots. Lives in `addons-client/`, which Global Packs force-enables on clients (client-side only). Shipped as our own derived build (release tag `assets-e19-1.4.4-r1`) because E19 1.4.4 bundles Cobblemon resolvers with pre-1.8 poser/model names, which made ~40 species render as the substitute doll; `scripts/build-e19-compat.py` strips those 47 files. `addons-client/e19_cobblemon_minimap_icons.source.toml` pins the upstream file the script starts from. Drop the derived build once E19 ships a Cobblemon 1.8 release |
+| E19 Cobblemon Minimap Icons | Pokémon head icons on Xaero's minimap and world map. Global Packs enables the upstream 1.5.10 zip in `addons-client/`. Its models and posers work with Cobblemon 1.8.4 without the old compatibility build |
 | Default Options | Ships default keybinds (`config/defaultoptions/keybindings.txt`) and first-run configs (`config/defaultoptions/extra/`) without overwriting player changes on updates (client-side only) |
 | Controlify | Controller / Steam Deck support with in-game button prompts and a virtual cursor for menus (pulls YACL). Also installed server-side so clients get analogue stick movement without a whitelist prompt and Bedrock-style reach-around placement; policies in `config/controlify/server.json` |
 | Sodium, ImmediatelyFast, Entity Culling, ModernFix, Dynamic FPS | Client performance; the set the Steam Deck needs (client-side only) |

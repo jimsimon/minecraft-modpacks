@@ -1,13 +1,13 @@
 name = "Cobblemon Smartphone"
-filename = "cobblemon_smartphone-fabric-1.1.3-patch1.8.0.jar"
+filename = "cobblemon_smartphone-fabric-2.8.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/n2f1HbK8/versions/h4RQl0Vp/cobblemon_smartphone-fabric-1.1.3-patch1.8.0.jar"
+url = "https://cdn.modrinth.com/data/n2f1HbK8/versions/rvYrRQCr/cobblemon_smartphone-fabric-2.8.0.jar"
 hash-format = "sha512"
-hash = "394daba9bc3d7a23eb2dbb93305eed25453da5553ba7cd9da8a858e9a23167c409321d171df95a352fbc8a44114dc77904543251c8d864a22912d29b93048306"
+hash = "2df1e0ddf418a35e2067ad6cdb1d43fa7df7143af5c5265843f9a5990dc930ec966bb8a0ad223ec65c806b952550f72103efa38163afa15bbd06d4d7a463ff40"
 
 [update]
 [update.modrinth]
 mod-id = "n2f1HbK8"
-version = "h4RQl0Vp"
+version = "rvYrRQCr"

@@ -1,13 +1,13 @@
 name = "Radical Cobblemon Trainers"
-filename = "rctmod-fabric-1.21.1-0.19.1-beta.jar"
+filename = "rctmod-fabric-1.21.1-0.19.3-beta.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/lRwTUnD7/versions/vp0EBPWW/rctmod-fabric-1.21.1-0.19.1-beta.jar"
+url = "https://cdn.modrinth.com/data/lRwTUnD7/versions/EzBXxYAL/rctmod-fabric-1.21.1-0.19.3-beta.jar"
 hash-format = "sha512"
-hash = "fd0e78f0e14f9b88ab7bbccc41d7da4cd1a822f698e4a21ebecab7d49ffa2d778b2d05bcb6c8dc8c17bd64cb132cd86d5910c990fa2ea7c6979dc51769b82217"
+hash = "48a29c93f6a70041e4e7923b133cea8ba56d513c8cc0c8f8f27ce467fdd06e56cfe95e0e696ea3d238939e9448b6f3bee1afca38e30a3403c1e25cd7db311c80"
 
 [update]
 [update.modrinth]
 mod-id = "lRwTUnD7"
-version = "vp0EBPWW"
+version = "EzBXxYAL"

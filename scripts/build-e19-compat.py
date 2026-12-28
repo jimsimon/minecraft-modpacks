@@ -5,8 +5,8 @@
 
 E19 (Modrinth: e19_cobblemon_minimap_icons) bundles its own copies of many
 Cobblemon *resolver* files so that every variant renders with a texture path
-Xaero's icon system can key on. Its last release predates Cobblemon 1.8, and
-1.8 renamed a number of posers and models, so any E19 resolver that still
+Xaero's icon system can key on. E19 1.4.4 predates Cobblemon 1.8, which
+renamed a number of posers and models, so any E19 resolver that still
 references an old name makes that species render as the substitute doll.
 
 This script downloads the E19 zip and the Cobblemon jar pinned in the pack,
@@ -15,7 +15,7 @@ Cobblemon, and writes a copy of the zip without those files (Cobblemon's own
 resolvers then apply for those species; their icons keep working because the
 E19 definition also lists Cobblemon's stock texture paths). A NOTICE file
 records the modification, as MPL-2.0 requires. Output is reproducible from
-the same inputs.
+the same inputs. If no files are dropped, use the upstream pack directly.
 """
 import argparse, hashlib, io, json, os, re, sys, urllib.request, zipfile
 

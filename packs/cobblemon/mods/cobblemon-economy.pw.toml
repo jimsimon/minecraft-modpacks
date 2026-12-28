@@ -1,13 +1,13 @@
 name = "Cobblemon Economy"
-filename = "cobblemon-economy-0.0.18.jar"
+filename = "cobblemon-economy-0.0.19.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/zfVCrbFk/versions/3xp4vMCk/cobblemon-economy-0.0.18.jar"
+url = "https://cdn.modrinth.com/data/zfVCrbFk/versions/p9SFZULm/cobblemon-economy-0.0.19.jar"
 hash-format = "sha512"
-hash = "cd002183b4873e8a580e4220f9779d8adae9e8efd92e9f7cbf1fb5ecdb958ed1afa3188ec257ec878483cca298a86dc07b170eabc395801f7c43eb5dd1744365"
+hash = "926455b93153f427935af080ccf661b046cdddb45e05952664688a0d2b059abb28b3f23f8a7aad6ed36ef290d7bffc235a7a3239c876e57bc527a2d6503d452d"
 
 [update]
 [update.modrinth]
 mod-id = "zfVCrbFk"
-version = "3xp4vMCk"
+version = "p9SFZULm"

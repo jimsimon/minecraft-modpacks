@@ -6,13 +6,13 @@ hash = "8f6fa13dd7e2cee50adace7f1083e5a5490928e16fe344e8ac882a19f3beb249"
 metafile = true
 
 [[files]]
-file = "addons-client/e19-cobblemon-minimap-icons.pw.toml"
-hash = "1abb9166c5cf2b048bb81fd3f8856e6ac29baa29e4eb43b355499f709b1ce470"
+file = "addons-client/e19_cobblemon_minimap_icons.pw.toml"
+hash = "6429830f7e10c37979fc3b6cb1ff3aca349ab452de4bf53b15525ecb446734bc"
 metafile = true
 
 [[files]]
 file = "addons/allthemons-x-mega-showdown-legacy.pw.toml"
-hash = "12dd7db62356a0b9cf97a7d6303005439bc571de723e7f605ed82b1ca3b44a43"
+hash = "a4712e315516cd28cf6344ad925b4782e990d9cc32d87b25a11495ff8f742c44"
 metafile = true
 
 [[files]]
@@ -58,12 +58,24 @@ hash = "10774f46f18b2f0ed79423069651003ed8a627c930796ccee41a5cc9da5fe2f9"
 
 [[files]]
 file = "config/starterkit/kits/Default.txt"
-hash = "23e47b76de9e23952a5c8452281673bd9df5498b6a7fff70b9c1e4524a66457e"
+hash = "ff83c1798aa1e452ee6821b37ce54e5e1417eaa4930d4a848fedb64c126de58b"
 
 [[files]]
 file = "datapacks/cobblemon-towns-structures-structures.pw.toml"
 hash = "a816905367bd94a17c02bc837254e398a80dd4e1bec50f4210e3d68c6ea60ca3"
 metafile = true
+
+[[files]]
+file = "datapacks/cobblesafari-plant-drops/data/cobblesafari/loot_table/blocks/buzzwole_plant.json"
+hash = "61e222e8e9a70700267f8b28e816102c0b6c0c467a4456268c648426353aee63"
+
+[[files]]
+file = "datapacks/cobblesafari-plant-drops/data/cobblesafari/loot_table/blocks/pheromosa_plant.json"
+hash = "b174d8456e163accb58ad7c580827446ef900a9d3b2cba685bcabac39dfe019e"
+
+[[files]]
+file = "datapacks/cobblesafari-plant-drops/pack.mcmeta"
+hash = "34033d10cf3b1b2fca0c58a0ec145c4c2bdd06a1bd1e7eab8e47fe71b4f88c26"
 
 [[files]]
 file = "datapacks/keep-inventory/data/keep_inventory/function/load.mcfunction"
@@ -117,6 +129,11 @@ hash = "0fb3808193da9b587367337d12d202d7b006e2522637a6502913d66a84f8626f"
 metafile = true
 
 [[files]]
+file = "mods/asymmetric-battles-api.pw.toml"
+hash = "b81f2775c61e2edd41fb6583d693caa872a3630c1876ea1f081a41a3c89260c0"
+metafile = true
+
+[[files]]
 file = "mods/athena-ctm.pw.toml"
 hash = "16f4aa64663e05ba013f9a38c69695e4086a6403575adb29b1379b417d28e519"
 metafile = true
@@ -138,12 +155,12 @@ metafile = true
 
 [[files]]
 file = "mods/catch-indicator.pw.toml"
-hash = "0b3f5077664c6c6a37f2f8b511c7d5f69afad78c707803a9ace94b0fbddab1e1"
+hash = "1209dc2d22f459d90d25b1e6a2b7aa0bbae9ba3784e74316144cba928aa12f27"
 metafile = true
 
 [[files]]
 file = "mods/catch-rate-display.pw.toml"
-hash = "aab58784abf7244373810eff5b06a8f870cbdc9c951fa6afaed0e2015291263f"
+hash = "210c6d8cf05a8c372f04594ea6b15df8bf96f26a666b32b6c0c7da2101a22a77"
 metafile = true
 
 [[files]]
@@ -158,12 +175,12 @@ metafile = true
 
 [[files]]
 file = "mods/cobble-caf-forms.pw.toml"
-hash = "00ba94864c4823cc542c6006b0cb14762ebbe872a9aed5d072d5dca5364dc46c"
+hash = "11a6d5cd5e318880b5c194dd6a85d938db75b0c6d3bd0370b2a02d9d2613ce93"
 metafile = true
 
 [[files]]
 file = "mods/cobblefurnies.pw.toml"
-hash = "4ea6079e726435a8a9ecc92824c9bd2e0636495a4d73f8641e014cd5060c4d45"
+hash = "bc4e4ba104df378021e1a23677456f688026bd24f798f9b1c1dd817d8a420fb4"
 metafile = true
 
 [[files]]
@@ -178,7 +195,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-economy.pw.toml"
-hash = "0ac2a913f8e82afeee6ec1c157474369557fa0142c37e6a9dd0ff27fa0d5e6f2"
+hash = "c65d250f1e31417879d80766ad8017106400ddd1e97b193c46098f62e1713b60"
 metafile = true
 
 [[files]]
@@ -193,7 +210,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-mega-showdown.pw.toml"
-hash = "ee057daa85d289dc2a860fcb7108d19d4b355235348498de63892daa262ec277"
+hash = "fff31a4e1b8891e2d654b3be08a85a8c09083b0203964c1aebb656b8371855fb"
 metafile = true
 
 [[files]]
@@ -203,7 +220,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-poke-fusion.pw.toml"
-hash = "5c46476044194177e215a49f5804b233a8bbb9583e9a0185eecb71c8a62f78f9"
+hash = "e74b19fb7bb02c6fb6ffa0822f302458cd841cc866f85f81b2e9b06cd26b1a09"
 metafile = true
 
 [[files]]
@@ -213,7 +230,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-pokenav.pw.toml"
-hash = "beef877ae05ddf412ce68470a80c59fa7fcf66e4eea2aaecdf267e84925c6822"
+hash = "ddaff70bffd36a1edc28076b120e23802ea79a6c1460b01a56c13c103af5844a"
 metafile = true
 
 [[files]]
@@ -223,7 +240,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-smartphone.pw.toml"
-hash = "91986edc20151860aeca66b7c9dc01fb226ad71392d6f02ffc639b8d315b3190"
+hash = "f62e9fc43326b63ada080aea52d0c3797a52971b81228688975e2f34f1264395"
 metafile = true
 
 [[files]]
@@ -233,7 +250,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-tim-core.pw.toml"
-hash = "ae7e1c76ffda4a7e1a081a62adb26fcfdfd3ce4fe65f12e13b330406aed05ec5"
+hash = "720d566f93a671c03994d9815afde4d86828c086a9bc849a38ea310e9c2916f3"
 metafile = true
 
 [[files]]
@@ -248,17 +265,17 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemonraiddens.pw.toml"
-hash = "d41249d71c78188b665c72dfc66cf9f3c7eb9a327fe8f2dc822ba650f709745f"
+hash = "1ca3dc52801c84b73b6ecd3dc5ddbe2c38d142c8f177bda2b0b4040e9f9518bc"
 metafile = true
 
 [[files]]
 file = "mods/cobblesafari.pw.toml"
-hash = "5a3b933cc7c4cb1b60e33779f2cff7583475e7c7b1eba023bf43739ab336cdd1"
+hash = "e0663a91b6762bf3e2a6c35b3574864e1670a57046e6a063a0f4b3758b69099c"
 metafile = true
 
 [[files]]
 file = "mods/cobbreeding.pw.toml"
-hash = "8f472ad517afe778fa8afbc7d84bad9f69e0e4ff9e83d2d2fca57b006d242b4c"
+hash = "1f99171b8e23441d463e890f02b7f6c023043a66f73db5d630fb491e1621742d"
 metafile = true
 
 [[files]]
@@ -308,7 +325,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "9645e76b2915aa43b0918e1ef20e1c01b64ba9073e35c8bcd70cf34af8ab604e"
+hash = "ca7e831562de1a2207be9a1a6eee3821d766ee72679700ce4bd4ca78c6102786"
 metafile = true
 
 [[files]]
@@ -358,7 +375,7 @@ metafile = true
 
 [[files]]
 file = "mods/impactor.pw.toml"
-hash = "c596ea90d30e90902ae992b2deea73bf87e0d3707e77fa15f8182fab335effe4"
+hash = "3db4d6fb9084b8fc513fed4ebc9fb86aac02fabf777ef505f43077f42764f2e0"
 metafile = true
 
 [[files]]
@@ -378,7 +395,7 @@ metafile = true
 
 [[files]]
 file = "mods/lasers-fakemon-pack.pw.toml"
-hash = "5272dfc9a54700f49888e8c003e4edd0151f917fd8c13be0272cf759a6ccacce"
+hash = "2c017a4ebc41dc40ae574cd5a26d48a898b8b8c368fed7f8aa55ba8b143a79e7"
 metafile = true
 
 [[files]]
@@ -436,7 +453,7 @@ metafile = true
 
 [[files]]
 file = "mods/navas-zamega.pw.toml"
-hash = "c55a705b886cfec789b438e41357f0aae83a7987b70364661ee3563530571fdf"
+hash = "c36ae82410eca471423dc0b23d423820ae342e1f73e86d4b7f14cb4b5db5e9bf"
 metafile = true
 
 [[files]]
@@ -452,6 +469,11 @@ metafile = true
 [[files]]
 file = "mods/ok-zoomer.pw.toml"
 hash = "58029f1f8d3ff8baef41e273399dc84a98c9bf447abaf607b2874038d4423055"
+metafile = true
+
+[[files]]
+file = "mods/os-cobblemon-library.pw.toml"
+hash = "afbf2881f9fe36344fcbe2df7f8ce3a392530c27e236c58dab22a680e1f8be27"
 metafile = true
 
 [[files]]
@@ -476,17 +498,17 @@ metafile = true
 
 [[files]]
 file = "mods/rad-gyms.pw.toml"
-hash = "aad89cd7c8293622f6e58c83a080d004a064f45ccdb84c8e93bd235b0ff5b534"
+hash = "812d10e40f546d3fd4e90c046a9bbdc86b8d04e6f1817eb728bb23a98b3a0a1a"
 metafile = true
 
 [[files]]
 file = "mods/rctapi.pw.toml"
-hash = "d93776295991e74e5d86b63ea9cbed68ea2f076a619f3afecff51484827760ce"
+hash = "4132b283ca222811e8c834242b7e5dd87bb042596de71c0130bee7a6ba1d071e"
 metafile = true
 
 [[files]]
 file = "mods/rctmod.pw.toml"
-hash = "139e5d7578723582f912f4a83e62065468b5cab439f55b9abe164b6c16198697"
+hash = "a70429c5e0a2b7ce0a7e194f088af8a4b324f4a10391c7f729ea5916d58658f9"
 metafile = true
 
 [[files]]

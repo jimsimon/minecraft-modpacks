@@ -1,13 +1,13 @@
 name = "Rad Gyms [Cobblemon]"
-filename = "rad-gyms-fabric-0.5.0.jar"
+filename = "rad-gyms-fabric-0.5.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/eF8kqlHd/versions/jNLB4nS8/rad-gyms-fabric-0.5.0.jar"
+url = "https://cdn.modrinth.com/data/eF8kqlHd/versions/phkPsqy1/rad-gyms-fabric-0.5.2.jar"
 hash-format = "sha512"
-hash = "6ff85093a5724b5314c7dc08e6dbdf2cf7e7f56509546652f2c15b8e0778dcf872ccf392acee64cd05f5bd87d6feea630c2d50c2cd307c81a4406caae1c9bf9f"
+hash = "b11c799397d740c2fce885a5a301da2fe03b788a82e72cff79b4529431b2e9e672d2c67e230f22054b86101324b8a276e86fd641754cce7eedf9c18bd2a4677f"
 
 [update]
 [update.modrinth]
 mod-id = "eF8kqlHd"
-version = "jNLB4nS8"
+version = "phkPsqy1"

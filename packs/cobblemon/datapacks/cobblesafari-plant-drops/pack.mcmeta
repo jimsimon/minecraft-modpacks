@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Fix CobbleSafari 0.4.1 plant age ranges for Minecraft 1.21.1"
+  }
+}

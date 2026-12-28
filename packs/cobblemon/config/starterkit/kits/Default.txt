@@ -7,7 +7,7 @@
 '1' : '{count:64,id:"minecraft:torch"}',
 '2' : '{count:1,id:"cobblesafari:rotomphone"}',
 '3' : '{count:1,id:"cobblemon:poke_rod"}',
-'4' : '{count:1,id:"cobblenav:pokenav_item"}',
+'4' : '{count:1,id:"cobblenav:pokenav_item_base"}',
 '5' : '{count:1,id:"cobblemon:pokedex_red"}',
 '6' : '{count:1,id:"minecraft:diamond_pickaxe"}',
 '7' : '{count:1,id:"minecraft:diamond_axe"}',
